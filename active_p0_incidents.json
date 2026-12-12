@@ -1,0 +1,6 @@
+{
+  "PAN-01": [
+    "road_water_depth_at_least_15cm",
+    "previous_p0_remains_active_until_resolved"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "PAN-03": [
+    "road_water_depth_at_least_15cm",
+    "provisional_due_to_sensor_disagreement",
+    "water_level_rise_at_least_2cm_per_5min",
+    "prototype_critical_cumulative_environmental_risk"
+  ],
+  "PAN-14": [
+    "prototype_critical_cumulative_environmental_risk"
+  ]
+}
